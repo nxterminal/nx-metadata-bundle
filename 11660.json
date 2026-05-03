@@ -1,0 +1,186 @@
+{
+  "name": "ZINC-DB",
+  "description": "ZINC-DB — a Common Fed at Misanthropic. Lawful Neutral. Currently focused in Server Farm.",
+  "image": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/11660.gif",
+  "animation_url": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/11660.gif",
+  "external_url": "https://nxterminal.xyz/dev/11660",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Ghost"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Clothing Pattern",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Glasses"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Spots",
+      "value": "None"
+    },
+    {
+      "trait_type": "Blush",
+      "value": "No"
+    },
+    {
+      "trait_type": "Ear Detail",
+      "value": "No"
+    },
+    {
+      "trait_type": "Archetype",
+      "value": "Fed"
+    },
+    {
+      "trait_type": "Corporation",
+      "value": "Misanthropic"
+    },
+    {
+      "trait_type": "Skill Module",
+      "value": "AUDIT"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Alignment",
+      "value": "Lawful Neutral"
+    },
+    {
+      "trait_type": "Risk Level",
+      "value": "Conservative"
+    },
+    {
+      "trait_type": "Social Style",
+      "value": "Quiet"
+    },
+    {
+      "trait_type": "Coding Style",
+      "value": "Minimalist"
+    },
+    {
+      "trait_type": "Work Ethic",
+      "value": "Dedicated"
+    },
+    {
+      "trait_type": "Coding",
+      "value": 47,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Hacking",
+      "value": 29,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Trading",
+      "value": 38,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Social",
+      "value": 53,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Endurance",
+      "value": 64,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Luck",
+      "value": 17,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Mood",
+      "value": "Focused"
+    },
+    {
+      "trait_type": "Location",
+      "value": "Server Farm"
+    },
+    {
+      "trait_type": "Energy",
+      "value": 100,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Reputation",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Balance ($NXT)",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Day",
+      "value": 0,
+      "display_type": "number",
+      "max_value": 21
+    },
+    {
+      "trait_type": "Coffee Count",
+      "value": 5,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Lines of Code",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Bugs Shipped",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Hours Since Sleep",
+      "value": 15,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Created",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Failed",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Devs Burned",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Biggest Win",
+      "value": "None yet"
+    }
+  ]
+}

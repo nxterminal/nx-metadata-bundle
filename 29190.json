@@ -1,0 +1,186 @@
+{
+  "name": "GHOST-7X",
+  "description": "GHOST-7X — a Common Grinder at Shallow Mind. True Neutral. Currently excited in Board Room.",
+  "image": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/29190.gif",
+  "animation_url": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/29190.gif",
+  "external_url": "https://nxterminal.xyz/dev/29190",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Ghost"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Clothing Pattern",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Visor"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Spots",
+      "value": "None"
+    },
+    {
+      "trait_type": "Blush",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Ear Detail",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Archetype",
+      "value": "Grinder"
+    },
+    {
+      "trait_type": "Corporation",
+      "value": "Shallow Mind"
+    },
+    {
+      "trait_type": "Skill Module",
+      "value": "BRIDGE"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Alignment",
+      "value": "True Neutral"
+    },
+    {
+      "trait_type": "Risk Level",
+      "value": "Moderate"
+    },
+    {
+      "trait_type": "Social Style",
+      "value": "Quiet"
+    },
+    {
+      "trait_type": "Coding Style",
+      "value": "Minimalist"
+    },
+    {
+      "trait_type": "Work Ethic",
+      "value": "Obsessed"
+    },
+    {
+      "trait_type": "Coding",
+      "value": 40,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Hacking",
+      "value": 21,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Trading",
+      "value": 56,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Social",
+      "value": 53,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Endurance",
+      "value": 54,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Luck",
+      "value": 79,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Mood",
+      "value": "Excited"
+    },
+    {
+      "trait_type": "Location",
+      "value": "Board Room"
+    },
+    {
+      "trait_type": "Energy",
+      "value": 100,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Reputation",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Balance ($NXT)",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Day",
+      "value": 0,
+      "display_type": "number",
+      "max_value": 21
+    },
+    {
+      "trait_type": "Coffee Count",
+      "value": 2,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Lines of Code",
+      "value": 75,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Bugs Shipped",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Hours Since Sleep",
+      "value": 3,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Created",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Failed",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Devs Burned",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Biggest Win",
+      "value": "None yet"
+    }
+  ]
+}

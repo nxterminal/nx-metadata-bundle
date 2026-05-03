@@ -1,0 +1,186 @@
+{
+  "name": "SHADE-3D",
+  "description": "SHADE-3D — a Legendary Influencer at Closed AI. True Neutral. Currently angry in The Graveyard.",
+  "image": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/7275.gif",
+  "animation_url": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/7275.gif",
+  "external_url": "https://nxterminal.xyz/dev/7275",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Bunny"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shirt"
+    },
+    {
+      "trait_type": "Clothing Pattern",
+      "value": "Solid"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Visor"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Spots",
+      "value": "Heavy"
+    },
+    {
+      "trait_type": "Blush",
+      "value": "No"
+    },
+    {
+      "trait_type": "Ear Detail",
+      "value": "No"
+    },
+    {
+      "trait_type": "Archetype",
+      "value": "Influencer"
+    },
+    {
+      "trait_type": "Corporation",
+      "value": "Closed AI"
+    },
+    {
+      "trait_type": "Skill Module",
+      "value": "DEPLOY"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Alignment",
+      "value": "True Neutral"
+    },
+    {
+      "trait_type": "Risk Level",
+      "value": "Reckless"
+    },
+    {
+      "trait_type": "Social Style",
+      "value": "Influencer"
+    },
+    {
+      "trait_type": "Coding Style",
+      "value": "Perfectionist"
+    },
+    {
+      "trait_type": "Work Ethic",
+      "value": "Dedicated"
+    },
+    {
+      "trait_type": "Coding",
+      "value": 65,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Hacking",
+      "value": 91,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Trading",
+      "value": 43,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Social",
+      "value": 79,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Endurance",
+      "value": 58,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Luck",
+      "value": 77,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Mood",
+      "value": "Angry"
+    },
+    {
+      "trait_type": "Location",
+      "value": "The Graveyard"
+    },
+    {
+      "trait_type": "Energy",
+      "value": 100,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Reputation",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Balance ($NXT)",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Day",
+      "value": 0,
+      "display_type": "number",
+      "max_value": 21
+    },
+    {
+      "trait_type": "Coffee Count",
+      "value": 1,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Lines of Code",
+      "value": 286,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Bugs Shipped",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Hours Since Sleep",
+      "value": 35,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Created",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Failed",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Devs Burned",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Biggest Win",
+      "value": "None yet"
+    }
+  ]
+}

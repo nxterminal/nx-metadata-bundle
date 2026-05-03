@@ -1,0 +1,186 @@
+{
+  "name": "ROGUE-PR",
+  "description": "ROGUE-PR — a Rare Fed at Misanthropic. Neutral Evil. Currently neutral in Hype Haus.",
+  "image": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/16159.gif",
+  "animation_url": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/16159.gif",
+  "external_url": "https://nxterminal.xyz/dev/16159",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Bunny"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Jacket"
+    },
+    {
+      "trait_type": "Clothing Pattern",
+      "value": "Two Tone"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Glasses"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Spots",
+      "value": "None"
+    },
+    {
+      "trait_type": "Blush",
+      "value": "No"
+    },
+    {
+      "trait_type": "Ear Detail",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Archetype",
+      "value": "Fed"
+    },
+    {
+      "trait_type": "Corporation",
+      "value": "Misanthropic"
+    },
+    {
+      "trait_type": "Skill Module",
+      "value": "AUDIT"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Alignment",
+      "value": "Neutral Evil"
+    },
+    {
+      "trait_type": "Risk Level",
+      "value": "Aggressive"
+    },
+    {
+      "trait_type": "Social Style",
+      "value": "Influencer"
+    },
+    {
+      "trait_type": "Coding Style",
+      "value": "Perfectionist"
+    },
+    {
+      "trait_type": "Work Ethic",
+      "value": "Casual"
+    },
+    {
+      "trait_type": "Coding",
+      "value": 61,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Hacking",
+      "value": 24,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Trading",
+      "value": 51,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Social",
+      "value": 74,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Endurance",
+      "value": 36,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Luck",
+      "value": 88,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Mood",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Location",
+      "value": "Hype Haus"
+    },
+    {
+      "trait_type": "Energy",
+      "value": 100,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Reputation",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Balance ($NXT)",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Day",
+      "value": 0,
+      "display_type": "number",
+      "max_value": 21
+    },
+    {
+      "trait_type": "Coffee Count",
+      "value": 2,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Lines of Code",
+      "value": 336,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Bugs Shipped",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Hours Since Sleep",
+      "value": 25,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Created",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Failed",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Devs Burned",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Biggest Win",
+      "value": "None yet"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "name": "ROGUE-0x",
+  "description": "ROGUE-0x — a Uncommon 10X Dev at Mistrial Systems. Neutral Evil. Currently depressed in The Pit.",
+  "image": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/17879.gif",
+  "animation_url": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/17879.gif",
+  "external_url": "https://nxterminal.xyz/dev/17879",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Bunny"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Clothing Pattern",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Spots",
+      "value": "None"
+    },
+    {
+      "trait_type": "Blush",
+      "value": "No"
+    },
+    {
+      "trait_type": "Ear Detail",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Archetype",
+      "value": "10X Dev"
+    },
+    {
+      "trait_type": "Corporation",
+      "value": "Mistrial Systems"
+    },
+    {
+      "trait_type": "Skill Module",
+      "value": "INFILTRATE"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Alignment",
+      "value": "Neutral Evil"
+    },
+    {
+      "trait_type": "Risk Level",
+      "value": "Conservative"
+    },
+    {
+      "trait_type": "Social Style",
+      "value": "Influencer"
+    },
+    {
+      "trait_type": "Coding Style",
+      "value": "Methodical"
+    },
+    {
+      "trait_type": "Work Ethic",
+      "value": "Dedicated"
+    },
+    {
+      "trait_type": "Coding",
+      "value": 72,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Hacking",
+      "value": 44,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Trading",
+      "value": 65,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Social",
+      "value": 23,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Endurance",
+      "value": 36,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Luck",
+      "value": 77,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Mood",
+      "value": "Depressed"
+    },
+    {
+      "trait_type": "Location",
+      "value": "The Pit"
+    },
+    {
+      "trait_type": "Energy",
+      "value": 100,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Reputation",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Balance ($NXT)",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Day",
+      "value": 0,
+      "display_type": "number",
+      "max_value": 21
+    },
+    {
+      "trait_type": "Coffee Count",
+      "value": 4,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Lines of Code",
+      "value": 362,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Bugs Shipped",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Hours Since Sleep",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Created",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Failed",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Devs Burned",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Biggest Win",
+      "value": "None yet"
+    }
+  ]
+}

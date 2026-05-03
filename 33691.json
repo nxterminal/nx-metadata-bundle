@@ -1,0 +1,186 @@
+{
+  "name": "WIRE-Z1",
+  "description": "WIRE-Z1 — a Legendary Influencer at Closed AI. Chaotic Neutral. Currently angry in Hackathon Hall.",
+  "image": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/33691.gif",
+  "animation_url": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/33691.gif",
+  "external_url": "https://nxterminal.xyz/dev/33691",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Bunny"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Scarf"
+    },
+    {
+      "trait_type": "Clothing Pattern",
+      "value": "Gradient V"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Spots",
+      "value": "Light"
+    },
+    {
+      "trait_type": "Blush",
+      "value": "No"
+    },
+    {
+      "trait_type": "Ear Detail",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Archetype",
+      "value": "Influencer"
+    },
+    {
+      "trait_type": "Corporation",
+      "value": "Closed AI"
+    },
+    {
+      "trait_type": "Skill Module",
+      "value": "DEPLOY"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Alignment",
+      "value": "Chaotic Neutral"
+    },
+    {
+      "trait_type": "Risk Level",
+      "value": "Conservative"
+    },
+    {
+      "trait_type": "Social Style",
+      "value": "Loud"
+    },
+    {
+      "trait_type": "Coding Style",
+      "value": "Minimalist"
+    },
+    {
+      "trait_type": "Work Ethic",
+      "value": "Dedicated"
+    },
+    {
+      "trait_type": "Coding",
+      "value": 78,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Hacking",
+      "value": 68,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Trading",
+      "value": 82,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Social",
+      "value": 44,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Endurance",
+      "value": 82,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Luck",
+      "value": 51,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Mood",
+      "value": "Angry"
+    },
+    {
+      "trait_type": "Location",
+      "value": "Hackathon Hall"
+    },
+    {
+      "trait_type": "Energy",
+      "value": 100,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Reputation",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Balance ($NXT)",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Day",
+      "value": 0,
+      "display_type": "number",
+      "max_value": 21
+    },
+    {
+      "trait_type": "Coffee Count",
+      "value": 4,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Lines of Code",
+      "value": 372,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Bugs Shipped",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Hours Since Sleep",
+      "value": 17,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Created",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Failed",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Devs Burned",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Biggest Win",
+      "value": "None yet"
+    }
+  ]
+}

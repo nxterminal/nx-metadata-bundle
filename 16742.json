@@ -1,0 +1,186 @@
+{
+  "name": "NOVA-V2",
+  "description": "NOVA-V2 — a Uncommon Degen at Misanthropic. Neutral Good. Currently depressed in Board Room.",
+  "image": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/16742.gif",
+  "animation_url": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/16742.gif",
+  "external_url": "https://nxterminal.xyz/dev/16742",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Bunny"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Clothing Pattern",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "Glasses"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Spots",
+      "value": "Light"
+    },
+    {
+      "trait_type": "Blush",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Ear Detail",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Archetype",
+      "value": "Degen"
+    },
+    {
+      "trait_type": "Corporation",
+      "value": "Misanthropic"
+    },
+    {
+      "trait_type": "Skill Module",
+      "value": "AUDIT"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Alignment",
+      "value": "Neutral Good"
+    },
+    {
+      "trait_type": "Risk Level",
+      "value": "Conservative"
+    },
+    {
+      "trait_type": "Social Style",
+      "value": "Quiet"
+    },
+    {
+      "trait_type": "Coding Style",
+      "value": "Perfectionist"
+    },
+    {
+      "trait_type": "Work Ethic",
+      "value": "Obsessed"
+    },
+    {
+      "trait_type": "Coding",
+      "value": 40,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Hacking",
+      "value": 51,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Trading",
+      "value": 29,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Social",
+      "value": 45,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Endurance",
+      "value": 44,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Luck",
+      "value": 60,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Mood",
+      "value": "Depressed"
+    },
+    {
+      "trait_type": "Location",
+      "value": "Board Room"
+    },
+    {
+      "trait_type": "Energy",
+      "value": 100,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Reputation",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Balance ($NXT)",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Day",
+      "value": 0,
+      "display_type": "number",
+      "max_value": 21
+    },
+    {
+      "trait_type": "Coffee Count",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Lines of Code",
+      "value": 491,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Bugs Shipped",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Hours Since Sleep",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Created",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Failed",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Devs Burned",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Biggest Win",
+      "value": "None yet"
+    }
+  ]
+}

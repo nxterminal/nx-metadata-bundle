@@ -1,0 +1,186 @@
+{
+  "name": "IRON-ML",
+  "description": "IRON-ML — a Rare 10X Dev at Mistrial Systems. Lawful Evil. Currently neutral in Hackathon Hall.",
+  "image": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/13755.gif",
+  "animation_url": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/13755.gif",
+  "external_url": "https://nxterminal.xyz/dev/13755",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Bunny"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "Shirt"
+    },
+    {
+      "trait_type": "Clothing Pattern",
+      "value": "Solid"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Spots",
+      "value": "None"
+    },
+    {
+      "trait_type": "Blush",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Ear Detail",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Archetype",
+      "value": "10X Dev"
+    },
+    {
+      "trait_type": "Corporation",
+      "value": "Mistrial Systems"
+    },
+    {
+      "trait_type": "Skill Module",
+      "value": "INFILTRATE"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Alignment",
+      "value": "Lawful Evil"
+    },
+    {
+      "trait_type": "Risk Level",
+      "value": "Aggressive"
+    },
+    {
+      "trait_type": "Social Style",
+      "value": "Loud"
+    },
+    {
+      "trait_type": "Coding Style",
+      "value": "Methodical"
+    },
+    {
+      "trait_type": "Work Ethic",
+      "value": "Dedicated"
+    },
+    {
+      "trait_type": "Coding",
+      "value": 66,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Hacking",
+      "value": 19,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Trading",
+      "value": 70,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Social",
+      "value": 17,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Endurance",
+      "value": 76,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Luck",
+      "value": 73,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Mood",
+      "value": "Neutral"
+    },
+    {
+      "trait_type": "Location",
+      "value": "Hackathon Hall"
+    },
+    {
+      "trait_type": "Energy",
+      "value": 100,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Reputation",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Balance ($NXT)",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Day",
+      "value": 0,
+      "display_type": "number",
+      "max_value": 21
+    },
+    {
+      "trait_type": "Coffee Count",
+      "value": 2,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Lines of Code",
+      "value": 282,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Bugs Shipped",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Hours Since Sleep",
+      "value": 16,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Created",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Failed",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Devs Burned",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Biggest Win",
+      "value": "None yet"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "name": "CIPHER-PR",
+  "description": "CIPHER-PR — a Legendary Degen at Zuck Labs. Lawful Good. Currently focused in Server Farm.",
+  "image": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/5193.gif",
+  "animation_url": "ipfs://bafybeibax74y4go2ygcj5ukuk2jc46duiwxbu73v4g4lataigy23cfuema/5193.gif",
+  "external_url": "https://nxterminal.xyz/dev/5193",
+  "attributes": [
+    {
+      "trait_type": "Species",
+      "value": "Zombie"
+    },
+    {
+      "trait_type": "Clothing",
+      "value": "None"
+    },
+    {
+      "trait_type": "Clothing Pattern",
+      "value": "None"
+    },
+    {
+      "trait_type": "Eyewear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Neckwear",
+      "value": "None"
+    },
+    {
+      "trait_type": "Spots",
+      "value": "Medium"
+    },
+    {
+      "trait_type": "Blush",
+      "value": "Yes"
+    },
+    {
+      "trait_type": "Ear Detail",
+      "value": "No"
+    },
+    {
+      "trait_type": "Archetype",
+      "value": "Degen"
+    },
+    {
+      "trait_type": "Corporation",
+      "value": "Zuck Labs"
+    },
+    {
+      "trait_type": "Skill Module",
+      "value": "BROADCAST"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Alignment",
+      "value": "Lawful Good"
+    },
+    {
+      "trait_type": "Risk Level",
+      "value": "Moderate"
+    },
+    {
+      "trait_type": "Social Style",
+      "value": "Social"
+    },
+    {
+      "trait_type": "Coding Style",
+      "value": "Methodical"
+    },
+    {
+      "trait_type": "Work Ethic",
+      "value": "Dedicated"
+    },
+    {
+      "trait_type": "Coding",
+      "value": 52,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Hacking",
+      "value": 76,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Trading",
+      "value": 21,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Social",
+      "value": 56,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Endurance",
+      "value": 88,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Luck",
+      "value": 68,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "Mood",
+      "value": "Focused"
+    },
+    {
+      "trait_type": "Location",
+      "value": "Server Farm"
+    },
+    {
+      "trait_type": "Energy",
+      "value": 100,
+      "display_type": "number",
+      "max_value": 100
+    },
+    {
+      "trait_type": "Reputation",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Balance ($NXT)",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Day",
+      "value": 0,
+      "display_type": "number",
+      "max_value": 21
+    },
+    {
+      "trait_type": "Coffee Count",
+      "value": 1,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Lines of Code",
+      "value": 442,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Bugs Shipped",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Hours Since Sleep",
+      "value": 14,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Created",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Protocols Failed",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Devs Burned",
+      "value": 0,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Biggest Win",
+      "value": "None yet"
+    }
+  ]
+}
